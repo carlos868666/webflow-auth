@@ -1,5 +1,7 @@
 // Authentication module
-function login(username, password) {
+function checkCredentals(username, password) {  // опечатка в названии
+    return username && password;
+}function login(username, password) {
     // TODO: Implement
 }
 
