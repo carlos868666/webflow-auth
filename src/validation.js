@@ -11,4 +11,9 @@ function validatePassword(password) {
     return password.length >= 8;
 >>>>>>> 390f628 (Add password validation)
 }
-module.exports = { validateEmail };
+
+function sanitizeInput(input) {
+    return input.replace(/[<>]/g, '');  // защита от XSS
+}
+
+module.exports = { validateEmail, validatePassword, sanitizeInput };
